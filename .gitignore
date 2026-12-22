@@ -1,0 +1,24 @@
+# Local media, working files and credentials
+/public/assets/optional/
+*.mp3
+card-font-duck*
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Tool output
+node_modules/
+dist/
+coverage/
+*.log
+*.zip
+*.7z
+
+# Editors and desktop files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

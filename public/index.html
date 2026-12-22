@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Christmas surprise for you</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="config.js"></script>
+  <script defer src="locales/zh-CN.js"></script>
+  <script defer src="locales/en-GB.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/music.js"></script>
+  <script defer src="js/art.js"></script>
+  <script defer src="js/share-codec.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" data-variable="Title" href="./">A Christmas surprise for you</a>
+    <nav id="nav">
+      <button id="switch-language" type="button">中文 / EN</button>
+      <button id="music" type="button" aria-pressed="false">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 18V5l10-2v12M10 8l10-2"/>
+            <ellipse cx="7" cy="18" rx="3" ry="2"/>
+            <ellipse cx="17" cy="15" rx="3" ry="2"/>
+          </g>
+        </svg>
+      </button>
+    </nav>
+  </header>
+  <main id="app"><p role="status"></p></main>
+  <footer>
+    <a href="font-licenses/NOTICE.txt" target="_blank" rel="noopener">字体许可 / Font licenses</a>
+  </footer>
+  <div id="toast" role="status"></div>
+</body>
+</html>

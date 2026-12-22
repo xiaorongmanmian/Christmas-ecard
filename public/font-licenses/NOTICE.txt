@@ -1,0 +1,40 @@
+字体许可及来源 / Font licenses and sources
+本目录同时列出可选字体。仅启用的字体会在贺卡中使用。
+
+AlexBrush — SIL Open Font License 1.1
+https://github.com/google/fonts/tree/main/ofl/alexbrush
+许可全文 / License file: AlexBrush.txt
+
+Arizonia — SIL Open Font License 1.1
+https://github.com/google/fonts/tree/main/ofl/arizonia
+许可全文 / License file: Arizonia.txt
+
+PinyonScript — SIL Open Font License 1.1
+https://github.com/google/fonts/tree/1a5cb6d5e182a43a53dc9b93b6605d9d8bdad4bc/ofl/pinyonscript
+许可全文 / License file: PinyonScript.txt
+Copyright 2022 The PinyonScript Project Authors (https://github.com/SorkinType/Pinyon)
+
+Fulgent — SIL Open Font License 1.1
+https://github.com/sth-of-yidatsai/Fulgent-typeface
+许可全文 / License file: Fulgent.txt
+
+HanaMinA — Hanazono Font License (selected)
+https://archive.debian.org/debian/pool/main/f/fonts-hanazono/fonts-hanazono_20160201.orig.tar.bz2
+许可全文 / License file: HanaMinA.txt
+
+ToneOZ — SIL Open Font License 1.1
+https://github.com/jeffreyxuan/toneoz-font-pinyin-wenkai/tree/v0.240331
+许可全文 / License file: ToneOZ.txt
+Copyright 2021 ToneOZ (https://toneoz.com)
+Copyright 2021 LXGW (https://github.com/lxgw/LxgwWenKai)
+Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+网站使用 v0.240331 的 WOFF2 分片版本。
+
+EBGaramond — SIL Open Font License 1.1
+https://github.com/google/fonts/tree/main/ofl/ebgaramond
+许可全文 / License file: EBGaramond.txt
+
+MaShanZheng — SIL Open Font License 1.1
+https://github.com/google/fonts/tree/main/ofl/mashanzheng
+许可全文 / License file: MaShanZheng.txt
+Copyright 2018 The MaShanZheng Project Authors (https://github.com/googlefonts/mashanzheng)
